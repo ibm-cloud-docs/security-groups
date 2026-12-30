@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: manage, details, edit, configure
 
@@ -12,10 +12,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing security groups
+# Managing security groups in the {{site.data.keyword.cloud_notm}} console
 {: #managing-sg}
 
-You can manage security groups by using the Security Groups page, or the Device Details page in the {{site.data.keyword.cloud}} console.
+Learn how to manage security groups by using the Security Groups page or the Device Details page in the {{site.data.keyword.cloud}} console.
 {: shortdesc}
 
 ## Managing security groups from the Security Groups page

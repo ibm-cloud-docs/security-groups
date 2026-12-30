@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: assign, instance
 
@@ -12,10 +12,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Assigning instances to the security group
+# Assigning instances to {{site.data.keyword.cloud_notm}} security groups
 {: #assigning-instances-to-the-security-group}
 
-You can assign {{site.data.keyword.cloud}} security group objects to instances in one of two ways.
+Learn how to assign {{site.data.keyword.cloud}} security group objects to instances by using the Security menu or the Devices menu in the {{site.data.keyword.cloud_notm}} console.
 {: shortdesc}
 
 ## Using the Security menu

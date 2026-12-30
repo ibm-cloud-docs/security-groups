@@ -13,12 +13,18 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - sg_index.md
-      - sg_overview.md
-      - sg_guidelines.md
-      - sg_network_config.md
-      - sg_perf_limits.md
-      - naas-overview.md
+      - topic: sg_index.md
+        navtitle: Getting started with security groups
+      - topic: sg_overview.md
+        navtitle: About security groups
+      - topic: sg_guidelines.md
+        navtitle: Security groups guidelines
+      - topic: sg_network_config.md
+        navtitle: Existing network configurations
+      - topic: sg_perf_limits.md
+        navtitle: Performance limitations (Classic)
+      - topic: naas-overview.md
+        navtitle: 'Demo: Network as a service'
       - include: ../fortigate-10g/explore-firewalls.md
       - link:
           label: What is network security?
@@ -26,22 +32,31 @@ toc:
   - navgroup:
       id: howto
       topics:
-      - sg_creating.md
-      - sg_managing.md
+      - topic: sg_creating.md
+        navtitle: Creating security groups and rules
+      - topic: sg_managing.md
+        navtitle: Managing security groups
       - add-existing-sg.md
-      - terraform.md
+      - topic: terraform.md
+        navtitle: Getting started with Terraform
       - topicgroup:
           label: Creating and managing a custom security group
           topics:
-          - custom-security-group.md
-          - csg_create.md
-          - csg_rule.md
-          - csg_assign_instances.md
-          - csg_edit.md
+          - topic: custom-security-group.md
+            navtitle: Creating and managing a custom security group
+          - topic: csg_create.md
+            navtitle: Creating a security group
+          - topic: csg_rule.md
+            navtitle: Creating a rule
+          - topic: csg_assign_instances.md
+            navtitle: Assigning instances
+          - topic: csg_edit.md
+            navtitle: Editing a security group
   - navgroup:
       id: reference
       topics:
-      - sg_api.md
+      - topic: sg_api.md
+        navtitle: Security group API reference
       - link:
           label: Terraform reference
           href: https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/security_group
@@ -49,4 +64,5 @@ toc:
   - navgroup:
       id: help
       topics:
-      - sg_ts_index.md
+      - topic: sg_ts_index.md
+        navtitle: Getting help and support

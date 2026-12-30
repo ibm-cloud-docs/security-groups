@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: edit, editing, modify, parameters, rules
 
@@ -12,10 +12,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Editing a security group
+# Editing security group settings in {{site.data.keyword.cloud_notm}}
 {: #editing-a-security-group}
 
-After you create your {{site.data.keyword.cloud}} security groups object, you can modify its parameters and rules.
+After you create your {{site.data.keyword.cloud}} security group, learn how to modify its parameters and rules by editing the security group details and rules in the {{site.data.keyword.cloud_notm}} console.
 {: shortdesc}
 
 ## Editing security group details

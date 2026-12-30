@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: create, new, rule, ssh, icmp
 
@@ -12,10 +12,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a rule
+# Creating security group rules in {{site.data.keyword.cloud_notm}}
 {: #creating-a-new-rule}
 
-You can allow incoming requests (SSH and ICMP) and their related (outgoing) traffic flows for your {{site.data.keyword.cloud}} security groups by following the instructions here.
+Learn how to allow incoming requests (SSH and ICMP) and their related (outgoing) traffic flows for your {{site.data.keyword.cloud}} security groups by creating rules.
 {: shortdesc}
 
 1. From the [IBM Cloud console](https://cloud.ibm.com/), click the Menu icon ![Menu icon](../../icons/icon_hamburger.svg) > **Classic Infrastructure** to get to the Classic Infrastructure landing page.

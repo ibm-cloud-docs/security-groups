@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: overview, logs, audit, features
 
@@ -12,10 +12,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About IBM security groups
+# Understanding {{site.data.keyword.cloud_notm}} security groups and rules
 {: #about-ibm-security-groups}
 
-An {{site.data.keyword.cloud}} security group is a set of IP filter rules that define how to handle incoming (ingress) and outgoing (egress) traffic to both the public and private interfaces of a virtual server instance. The rules that you add to a security group are known as security group rules.
+Learn how {{site.data.keyword.cloud}} security groups use IP filter rules to handle incoming (ingress) and outgoing (egress) traffic for virtual server instances. A security group is a set of IP filter rules that define how to handle traffic to both the public and private interfaces of a virtual server instance. The rules that you add to a security group are known as security group rules.
 {: shortdesc}
 
 * You can assign security groups to the public and private network interfaces of a single virtual server or multiple virtual server instances.
