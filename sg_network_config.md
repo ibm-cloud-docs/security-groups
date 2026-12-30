@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: configuration, network, virtual server, instance, security
 
@@ -13,10 +13,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Existing network configurations and security groups
+# Configuring security groups with existing {{site.data.keyword.cloud_notm}} network settings
 {: #existing-network-configurations-and-security-groups}
 
-A security group augments any existing network configuration. Therefore, a security group cannot span across networks that cannot communicate with one another.
+Learn how {{site.data.keyword.cloud}} security groups augment existing network configurations. A security group cannot span across networks that cannot communicate with one another.
 {: shortdesc}
 
 Security groups are interface constructs, they're not IP-specific. When a virtual server has a public interface with a security group applied, the security group also applies to the interfaces assigned to the portable subnet.

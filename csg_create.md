@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: create, configure, configuration, custom
 
@@ -12,7 +12,7 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a security group
+# Creating and configuring an {{site.data.keyword.cloud_notm}} security group
 {: #creating-a-security-group}
 
 You can create and configure a custom IBM™ Cloud Security Group by using the instructions here.
@@ -31,3 +31,4 @@ Note that the **Create group with a default…** checkbox is unmarked. This cond
 {: #next-step-2}
 
 [Create a rule](/docs/security-groups?topic=security-groups-creating-a-new-rule) to allow incoming requests (SSH and ICMP) and their related (outgoing) traffic flows.
+ng) traffic flows.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-30"
 
 keywords: help, support, troubleshoot, contact
 
@@ -13,10 +13,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support
+# Getting help and support for {{site.data.keyword.cloud_notm}} security groups
 {: #gettinghelp}
 
-If you experience an issue or have questions when using Security groups, you can use the following resources before you open a support case.
+If you experience an issue or have questions when using {{site.data.keyword.cloud}} security groups, use the following resources before you open a support case.
 {: shortdesc}
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.

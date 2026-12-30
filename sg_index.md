@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2024
-lastupdated: "2024-08-02"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: order, overview, use cases, security groups
 
@@ -13,10 +13,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting started with IBM security groups
+# Getting started with security groups on {{site.data.keyword.cloud_notm}}
 {: #getting-started}
 
-You can use security groups to enact a set of IP filter rules that define how to handle incoming and outgoing traffic to both the public and private interfaces of a virtual server instance.
+Learn how to use {{site.data.keyword.cloud}} security groups to control incoming and outgoing traffic to the public and private interfaces of your virtual server instances with IP filter rules.
 {: shortdesc}
 
 To get started, order a virtual server instance and assign a security group.

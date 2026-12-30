@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: create, rules, assign, interface, virtual server
 
@@ -11,10 +11,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating security groups and rules
+# Creating {{site.data.keyword.cloud_notm}} security groups and rules
 {: #creating-security-groups}
 
-You can create an {{site.data.keyword.cloud}} security group and its associated rules and then assign it to the interfaces of one or more virtual server instances to enable a virtual firewall.
+Learn how to create an {{site.data.keyword.cloud}} security group and its associated rules, and then assign it to the interfaces of one or more virtual server instances to enable a virtual firewall.
 {: shortdesc}
 
 ## Creating a security group

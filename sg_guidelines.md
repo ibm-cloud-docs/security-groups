@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: security, guidelines, rules
 
@@ -12,7 +12,7 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Security groups guidelines
+# Configuring {{site.data.keyword.cloud_notm}} security groups: Best practices
 {: #security-groups-guidelines}
 
 Consider the following guidelines when working with IBM™ Cloud Security Groups.
@@ -50,3 +50,4 @@ Consider the following guidelines when working with IBM™ Cloud Security Groups
 
 * You cannot delete a security group that is assigned to one or more running virtual server instances.
 * You cannot delete a security group that another security group is referencing in one of its rules.
+erencing in one of its rules.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: create, manage, custom, instance, assign, edit
 
@@ -12,10 +12,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating and managing a custom security group
+# Creating and managing custom security groups in {{site.data.keyword.cloud_notm}}
 {: #creating-and-managing-a-custom-security-group}
 
-In this tutorial learn how to create, assign instances to, and edit a custom {{site.data.keyword.cloud}} security group.
+In this step-by-step tutorial, learn how to create, assign instances to, and edit a custom {{site.data.keyword.cloud}} security group.
 {: shortdesc}
 
 ## What you'll need

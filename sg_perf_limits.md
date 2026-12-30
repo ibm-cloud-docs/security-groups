@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-24"
+lastupdated: "2026-12-30"
 
 keywords: performance, limits, limitations, rules
 
@@ -13,10 +13,10 @@ subcollection: security-groups
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Performance limitations for security groups (Classic)
+# Understanding {{site.data.keyword.cloud_notm}} Classic security group performance limits
 {: #performance-limitations-for-security-groups}
 
-Some performance limitations exist for security groups and their associated rules.
+Learn about the performance limitations for {{site.data.keyword.cloud}} Classic security groups and their associated rules, including limits per network interface, account, and security group.
 {: shortdesc}
 
 | Resource                                                  | Limit                                               |
